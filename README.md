@@ -11,7 +11,7 @@ Here is my digital sandbox where I spice things up with unexpected 'features'! ğ
 </div>
 
 <!-- About -->
-## About Me <img src="https://raw.githubusercontent.com/justramle/justramle/main/images/pro.png" alt="boba" width="8%">
+## About Me <img src="https://raw.githubusercontent.com/justramle/justramle/main/images/pro.png" alt="boba" width="8%"> ğŸ¥¢
 
 <div> 
 
