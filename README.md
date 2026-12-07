@@ -29,7 +29,7 @@ Here is my digital sandbox where I spice things up with unexpected 'features'! ğ
 </div>
 
 ## Tech stack ğŸ› ï¸
-<img align="right" src="https://api.daily.dev/devcards/c2775addb6e44370809dfd34a6568f30.png?r=45r" width="12%" alt="Tram Le's Dev Card"/>
+<img align="right" src="https://api.daily.dev/devcards/c2775addb6e44370809dfd34a6568f30.png?r=45r" width="20%" alt="Tram Le's Dev Card"/>
 
 
 ![Static Badge](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
@@ -49,7 +49,7 @@ Here is my digital sandbox where I spice things up with unexpected 'features'! ğ
 ![Static Badge](https://img.shields.io/badge/CSS-2465F1?style=for-the-badge&logo=css3&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 
-<!-- <img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=justramle&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&layout=compact&hide_progress=true"> -->
+<!-- <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=justramle&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&layout=compact&hide_progress=true"> -->
 
 <!--
 ## Welcome to my Boba-VietFood WordCloud
