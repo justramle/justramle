@@ -49,7 +49,7 @@ Here is my digital sandbox where I spice things up with unexpected 'features'! ð
 ![Static Badge](https://img.shields.io/badge/CSS-2465F1?style=for-the-badge&logo=css3&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 
-<!-- <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=justramle&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&layout=compact&hide_progress=true"> -->
+<!-- <img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=justramle&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&layout=compact&hide_progress=true"> -->
 
 <!--
 ## Welcome to my Boba-VietFood WordCloud
